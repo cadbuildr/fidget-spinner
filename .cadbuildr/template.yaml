@@ -1,0 +1,14 @@
+# How this project's Hub page is set up (template: default in pyproject.toml).
+
+models:
+  spinner: { title: Fidget spinner, file: fidget/fidget_spinner_assy.py, description: "Assembled three-arm spinner with four 626D bearings and top/bottom finger holders" }
+  spinner-holder: { title: Finger holder, file: views/spinner_holder.py, description: "Lathed central finger grip with bearing bore fit and lip" }
+  ball-bearing: { title: 626D ball bearing, file: views/ball_bearing.py, description: "Simplified 19 mm OD x 6 mm ID x 6 mm height bearing ring" }
+
+guidance: |
+  The three-arm body (`RoundedTriangularBody`) and full assembly (`AssembledBearingBody`)
+  live in `fidget/fidget_spinner_assy.py`. Individual components live in
+  `fidget/ball_bearing_part.py` (`BallBearing626D`) and `fidget/spinner_holder_part.py`
+  (`SpinnerHolder`). Key dimensions are class constants (`BODY_THICKNESS`,
+  `BEARING_CENTER_OFFSET`, `OUTER_DIAMETER`, `INNER_DIAMETER`, `BEARING_FIT_RADIUS`);
+  keep matching clearances aligned across the body, bearing, and holder when editing.
