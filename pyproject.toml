@@ -18,3 +18,6 @@ logo = "logo.png"
 [tool.cadbuildr.dependencies]
 cadbuildr-foundation = "^0.0.0.14"
 cadbuildr-stdlib = "^0.0.0.1"
+
+[tool.cadbuildr.project]
+template = "default"
