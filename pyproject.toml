@@ -1,3 +1,14 @@
+[project]
+name = "fidget-spinner"
+version = "0.1.0"
+description = "Parametric fidget spinner assembly with ball bearing and spinner holder in CADbuildr Foundation."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "cadbuildr-foundation>=0.4.0,<0.5.0",
+    "cadbuildr-stdlib>=0.6.0,<0.7.0",
+]
+
 [tool.poetry]
 name = "fidget"
 version = "0.1.0"
